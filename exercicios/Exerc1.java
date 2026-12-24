@@ -12,11 +12,11 @@ public class Exerc1 {
 
         if(n1 >n2){
             System.out.printf("Primeiro número: %.2f %n Segundo número: %.2f %n O maior número é o %.2f", n1, n2, n1);
-        }else if(n2 >n1){
+        }else if(n2 > n1){
             System.out.printf("Primeiro número: %.2f %nSegundo número: %.2f %nO maior número é o %.2f", n1, n2, n2);
         }else{
             System.out.printf("Primeiro número: %.2f %nSegundo número: %.2f %nOs números são iguais.", n1, n2);
         }
-        
+        entrada.close();
     }
 }
